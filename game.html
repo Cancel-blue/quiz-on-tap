@@ -23,7 +23,12 @@
         🎮 TRẮC NGHIỆM
         <small style="display:block;font-size:12px;font-weight:600;opacity:.9;margin-top:4px">Đề ôn tập ABCD</small>
       </button>
-
+<!-- NÚT MỚI: ĐỀ CUỐI KÌ -->
+<button class="btn-primary" onclick="chonBoDe('cuoiki')"
+        style="background:linear-gradient(90deg,#10b981,#059669);padding:22px 16px">
+  🏁 ĐỀ CUỐI KÌ
+  <small style="display:block;font-size:12px;font-weight:600;opacity:.9;margin-top:4px">Trắc nghiệm & Đúng/Sai</small>
+</button>
       <!-- NÚT 2: ĐÚNG/SAI & TRẢ LỜI NGẮN -->
       <button class="btn-primary" onclick="toggleMenuDungSai()"
               style="background:linear-gradient(90deg,#3b82f6,#2563eb);padding:22px 16px">
@@ -414,8 +419,14 @@ document.addEventListener("DOMContentLoaded", ()=>{
     }
   }
 
-  let dataPath = (set === "full") ? ("data/" + mon + "-full-" + de + ".js") : ("data/" + mon + "-truong.js");
-
+  let dataPath = "";
+if (set === "full") {
+  dataPath = "data/" + mon + "-full-" + de + ".js";
+} else if (set === "cuoiki" && mon === "lich-su") {
+  dataPath = "data/lich-su-cuoiki.js"; // Gọi file cuối kì vừa tạo
+} else {
+  dataPath = "data/" + mon + "-truong.js";
+}
   const script = document.createElement("script");
   script.src = dataPath;
 
