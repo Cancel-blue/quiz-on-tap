@@ -60,9 +60,10 @@ if (currentSet === "dungsai") {
     QUESTIONS = allQuestions.filter(q => q.type === "dungsai");
 } else if (currentSet === "tlngan") {
     QUESTIONS = allQuestions.filter(q => q.type === "tlngan");
-} else if (currentSet === "cuoiki") {
-    // Chế độ cuối kì: Lấy TẤT CẢ câu hỏi (cả ABCD và Đúng/Sai)
-    QUESTIONS = allQuestions; 
+} else if (currentSet === "ck-tn") {
+    QUESTIONS = allQuestions.filter(q => q.type === "abcd"); // Chỉ lấy trắc nghiệm
+} else if (currentSet === "ck-ds") {
+    QUESTIONS = allQuestions.filter(q => q.type === "dungsai"); // Chỉ lấy đúng/sai
 } else {
     QUESTIONS = allQuestions.filter(q => q.type === "abcd");
 }
