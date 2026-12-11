@@ -414,19 +414,23 @@ document.addEventListener("DOMContentLoaded", ()=>{
   if(titleEl) titleEl.textContent = info.icon + " " + info.name;
 
   const subEl = document.getElementById("monSub");
-  if(subEl){
-    if(set === "full"){
-      const diffNames = { mediumFull: "Trung bình", hardFull: "Khó", extremeFull: "Siêu khó", pvpFull: "PVP 4 người" };
-      const savedDiff = sessionStorage.getItem("chosenDiff") || "mediumFull";
-      subEl.textContent = "📚 Đề " + de + " • " + (diffNames[savedDiff] || savedDiff);
-    } else if (set === "dungsai") {
-      subEl.textContent = "✅ Trắc nghiệm Đúng/Sai";
-    } else if (set === "tlngan") {
-      subEl.textContent = "✍️ Trắc nghiệm Trả lời ngắn";
-    } else {
-      subEl.textContent = info.sub;
-    }
+if(subEl){
+  if(set === "full"){
+    const diffNames = { mediumFull: "Trung bình", hardFull: "Khó", extremeFull: "Siêu khó", pvpFull: "PVP 4 người" };
+    const savedDiff = sessionStorage.getItem("chosenDiff") || "mediumFull";
+    subEl.textContent = "📚 Đề " + de + " • " + (diffNames[savedDiff] || savedDiff);
+  } else if (set === "dungsai") {
+    subEl.textContent = "✅ Trắc nghiệm Đúng/Sai";
+  } else if (set === "tlngan") {
+    subEl.textContent = "✍️ Trắc nghiệm Trả lời ngắn";
+  } else if (set === "ck-tn") {
+    subEl.textContent = "🏁 Trắc nghiệm Cuối Kì";
+  } else if (set === "ck-ds") {
+    subEl.textContent = "✅ Đúng/Sai & Trả lời ngắn Cuối Kì";
+  } else {
+    subEl.textContent = info.sub;
   }
+}
 
   let dataPath = "";
 if (set === "full") {
