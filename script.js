@@ -63,7 +63,8 @@ if (currentSet === "dungsai") {
 } else if (currentSet === "ck-tn") {
     QUESTIONS = allQuestions.filter(q => q.type === "abcd"); // Chỉ lấy trắc nghiệm
 } else if (currentSet === "ck-ds") {
-    QUESTIONS = allQuestions.filter(q => q.type === "dungsai"); // Chỉ lấy đúng/sai
+    // Lấy CẢ Đúng/Sai và Trả lời ngắn
+    QUESTIONS = allQuestions.filter(q => q.type === "dungsai" || q.type === "tlngan"); 
 } else {
     QUESTIONS = allQuestions.filter(q => q.type === "abcd");
 }
