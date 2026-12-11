@@ -18,23 +18,25 @@
     <div style="display:grid;gap:14px;margin-top:14px">
       
       <!-- NÚT 1: TRẮC NGHIỆM -->
-      <button class="btn-primary" onclick="chonBoDe('truong')"
-              style="background:linear-gradient(90deg,#fbbf24,#f59e0b);padding:22px 16px">
-        🎮 TRẮC NGHIỆM
-        <small style="display:block;font-size:12px;font-weight:600;opacity:.9;margin-top:4px">Đề ôn tập ABCD</small>
-      </button>
-<!-- NÚT TRẮC NGHIỆM CUỐI KÌ -->
-<button class="btn-primary" onclick="chonBoDe('ck-tn')"
+      <!-- NÚT 1: TRẮC NGHIỆM GIỮA KÌ -->
+<button class="btn-primary" onclick="chonBoDe('truong')"
         style="background:linear-gradient(90deg,#fbbf24,#f59e0b);padding:22px 16px">
-  🏁 TRẮC NGHIỆM CK
-  <small style="display:block;font-size:12px;font-weight:600;opacity:.9;margin-top:4px">40 câu ABCD Cuối Kì</small>
+  🎮 TRẮC NGHIỆM (GIỮA KÌ)
+  <small style="display:block;font-size:12px;font-weight:600;opacity:.9;margin-top:4px">Đề ôn tập ABCD</small>
 </button>
 
-<!-- NÚT ĐÚNG/SAI CUỐI KÌ -->
+<!-- NÚT TRẮC NGHIỆM CUỐI KÌ -->
+<button class="btn-primary" onclick="chonBoDe('ck-tn')"
+        style="background:linear-gradient(90deg,#10b981,#059669);padding:22px 16px">
+  🏁 TRẮC NGHIỆM CUỐI KÌ
+  <small style="display:block;font-size:12px;font-weight:600;opacity:.9;margin-top:4px">Trắc nghiệm ABCD Cuối Kì</small>
+</button>
+
+<!-- NÚT ĐÚNG/SAI & TRẢ LỜI NGẮN CUỐI KÌ -->
 <button class="btn-primary" onclick="chonBoDe('ck-ds')"
-        style="background:linear-gradient(90deg,#3b82f6,#2563eb);padding:22px 16px">
-  ✅ ĐÚNG/SAI CK
-  <small style="display:block;font-size:12px;font-weight:600;opacity:.9;margin-top:4px">Đọc hiểu tư liệu Cuối Kì</small>
+        style="background:linear-gradient(90deg,#8b5cf6,#6d28d9);padding:22px 16px">
+  ✅ ĐÚNG/SAI & TLN CUỐI KÌ
+  <small style="display:block;font-size:12px;font-weight:600;opacity:.9;margin-top:4px">Đọc hiểu & Trả lời ngắn</small>
 </button>
       <!-- NÚT 2: ĐÚNG/SAI & TRẢ LỜI NGẮN -->
       <button class="btn-primary" onclick="toggleMenuDungSai()"
@@ -430,7 +432,7 @@ document.addEventListener("DOMContentLoaded", ()=>{
 if (set === "full") {
   dataPath = "data/" + mon + "-full-" + de + ".js";
 } else if (set === "ck-tn" || set === "ck-ds") {
-  dataPath = "data/lich-su-cuoiki.js"; 
+  dataPath = "data/" + mon + "-cuoiki.js"; // Tự động nhận diện môn học
 } else {
   dataPath = "data/" + mon + "-truong.js";
 }
