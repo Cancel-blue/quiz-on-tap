@@ -12,16 +12,15 @@ window.ON_TAP_DATA = [
   { type: "abcd", q: "Một cơ thể có kiểu gene AaBbDdEe, các cặp gene phân li độc lập. Số loại giao tử tối đa là", o: ["4.", "6.", "8.", "16."], a: 3, explain: "Có 4 cặp dị hợp phân li độc lập, số giao tử = 2^4 = 16." },
   { type: "abcd", q: "Một loài có bộ nhiễm sắc thể 2n = 18. Giao tử bình thường của loài có số nhiễm sắc thể là", o: ["9.", "18.", "27.", "36."], a: 0, explain: "Giao tử bình thường là bộ đơn bội n = 18/2 = 9." },
   { type: "abcd", q: "Sự phối hợp của nhân đôi, giảm phân và thụ tinh góp phần", o: ["làm bộ nhiễm sắc thể tăng gấp đôi qua mỗi thế hệ.", "duy trì ổn định bộ nhiễm sắc thể đặc trưng của loài qua các thế hệ.", "loại bỏ hoàn toàn biến dị di truyền.", "làm mọi cá thể có kiểu gene giống nhau."], a: 1, explain: "Sự phối hợp 3 quá trình giúp duy trì ổn định bộ NST đặc trưng của loài." },
-  { type: "abcd", q: "Dạng đột biến cấu trúc nhiễm sắc thể làm mất đi một đoạn là", o: ["lặp đoạn.", "đảo đoạn.", "mất đoạn.", "chuyển đoạn."], a: 2, explain: "Mất đoạn làm mất vật chất di truyền." },
-  { type: "abcd", q: "Dạng đột biến cấu trúc nhiễm sắc thể làm một đoạn bị quay 180° là", o: ["mất đoạn.", "đảo đoạn.", "lặp đoạn.", "chuyển đoạn."], a: 1, explain: "Đảo đoạn là đoạn NST đứt ra, quay ngược 180 độ rồi nối lại." },
-  { type: "abcd", q: "Sự trao đổi đoạn giữa hai nhiễm sắc thể không tương đồng là", o: ["mất đoạn.", "đảo đoạn.", "chuyển đoạn.", "lặp đoạn."], a: 2, explain: "Chuyển đoạn là trao đổi đoạn giữa các NST không tương đồng." },
-  { type: "abcd", q: "Đột biến lệch bội là dạng đột biến", o: ["thay đổi số lượng ở một hoặc một số cặp nhiễm sắc thể.", "làm tăng số lượng ở một hoặc một số cặp nhiễm sắc thể.", "thay đổi trình tự nucleotide của gene.", "chỉ xảy ra ở tế bào chất."], a: 0, explain: "Đột biến lệch bội là sự thay đổi số lượng NST ở một hoặc một số cặp NST tương đồng." },
-  { type: "abcd", q: "Thể ba có bộ nhiễm sắc thể là", o: ["2n - 1.", "2n + 1.", "3n.", "4n."], a: 1, explain: "Thể ba có công thức là 2n + 1." },
-  { type: "abcd", q: "Mất đoạn nhiễm sắc thể thường gây hậu quả nghiêm trọng vì", o: ["làm tăng số bản sao của mọi gene.", "làm mất một số gene, gây mất cân bằng hệ gene.", "luôn tạo ra thể đa bội.", "không ảnh hưởng đến vật chất di truyền."], a: 1, explain: "Mất đoạn làm giảm số lượng gene, gây mất cân bằng hệ gene nên thường gây chết." },
-  { type: "abcd", q: "Trong chọn giống cây trồng, người ta thường gây đột biến đa bội lẻ để tạo ra các giống dưa hấu, nho, chùm quả to, không hạt. Nguyên nhân không tạo được hạt là do:", o: ["hoa của cây tam bội không có nhị và nhụy nên không thể thụ phấn.", "tế bào của cây tam bội không thể thực hiện quá trình nguyên phân để tạo phôi.", "bộ NST lẻ (3n) gây khó khăn cho sự tiếp hợp và phân li NST trong giảm phân nên hầu như không tạo được giao tử bình thường.", "cây tam bội thiếu hoàn toàn các hormone kích thích sự hình thành hạt sau thụ tinh."], a: 2, explain: "Thể đa bội lẻ (3n) bị rối loạn phân li NST trong giảm phân nên bất thụ, không tạo hạt." },
-  { type: "abcd", q: "Một tế bào sinh tinh có 2n = 46, không phân li cả cặp NST 21 ở giảm phân I, giảm phân II bình thường. Các loại tinh trùng có thể tạo ra mang", o: ["23 và 24 NST.", "22 và 24 NST.", "23 và 22 NST.", "46 và 23 NST."], a: 1, explain: "Tế bào sinh tinh 2n=46. Nếu cặp 21 không phân li ở GP I, sẽ tạo 2 tế bào: 1 chứa 22 NST (thiếu NST 21), 1 chứa 24 NST (thừa NST 21)." },
-  { type: "abcd", q: "Một nhiễm sắc thể có trình tự gene ABCDEFGH bị mất đoạn DE. Trình tự còn lại là", o: ["ABCFGH.", "ABDEFGH.", "ABCDEH.", "ABCDEFGH."], a: 0, explain: "Mất đoạn DE thì đoạn còn lại nối lại thành ABCFGH." }
-  ],
+{ type: "abcd", q: "Dạng đột biến cấu trúc nhiễm sắc thể làm mất đi một đoạn là", o: ["lặp đoạn.", "đảo đoạn.", "mất đoạn.", "chuyển đoạn."], a: 2, explain: "Mất đoạn làm mất vật chất di truyền." },
+{ type: "abcd", q: "Dạng đột biến cấu trúc nhiễm sắc thể làm một đoạn bị quay 180° là", o: ["mất đoạn.", "đảo đoạn.", "lặp đoạn.", "chuyển đoạn."], a: 1, explain: "Đảo đoạn là đoạn NST đứt ra, quay ngược 180 độ rồi nối lại." },
+{ type: "abcd", q: "Sự trao đổi đoạn giữa hai nhiễm sắc thể không tương đồng là", o: ["mất đoạn.", "đảo đoạn.", "chuyển đoạn.", "lặp đoạn."], a: 2, explain: "Chuyển đoạn là trao đổi đoạn giữa các NST không tương đồng." },
+{ type: "abcd", q: "Đột biến lệch bội là dạng đột biến", o: ["thay đổi số lượng ở một hoặc một số cặp nhiễm sắc thể.", "làm tăng số lượng ở một hoặc một số cặp nhiễm sắc thể.", "thay đổi trình tự nucleotide của gene.", "chỉ xảy ra ở tế bào chất."], a: 0, explain: "Đột biến lệch bội là sự thay đổi số lượng NST ở một hoặc một số cặp NST tương đồng." },
+{ type: "abcd", q: "Thể ba có bộ nhiễm sắc thể là", o: ["2n - 1.", "2n + 1.", "3n.", "4n."], a: 1, explain: "Thể ba có công thức là 2n + 1." },
+{ type: "abcd", q: "Mất đoạn nhiễm sắc thể thường gây hậu quả nghiêm trọng vì", o: ["làm tăng số bản sao của mọi gene.", "làm mất một số gene, gây mất cân bằng hệ gene.", "luôn tạo ra thể đa bội.", "không ảnh hưởng đến vật chất di truyền."], a: 1, explain: "Mất đoạn làm giảm số lượng gene, gây mất cân bằng hệ gene nên thường gây chết." },
+{ type: "abcd", q: "Trong chọn giống cây trồng, người ta thường gây đột biến đa bội lẻ để tạo ra các giống dưa hấu, nho, chùm quả to, không hạt. Nguyên nhân không tạo được hạt là do:", o: ["hoa của cây tam bội không có nhị và nhụy nên không thể thụ phấn.", "tế bào của cây tam bội không thể thực hiện quá trình nguyên phân để tạo phôi.", "bộ NST lẻ (3n) gây khó khăn cho sự tiếp hợp và phân li NST trong giảm phân nên hầu như không tạo được giao tử bình thường.", "cây tam bội thiếu hoàn toàn các hormone kích thích sự hình thành hạt sau thụ tinh."], a: 2, explain: "Thể đa bội lẻ (3n) bị rối loạn phân li NST trong giảm phân nên bất thụ, không tạo hạt." },
+{ type: "abcd", q: "Một tế bào sinh tinh có 2n = 46, không phân li cả cặp NST 21 ở giảm phân I, giảm phân II bình thường. Các loại tinh trùng có thể tạo ra mang", o: ["23 và 24 NST.", "22 và 24 NST.", "23 và 22 NST.", "46 và 23 NST."], a: 1, explain: "Tế bào sinh tinh 2n=46. Nếu cặp 21 không phân li ở GP I, sẽ tạo 2 tế bào: 1 chứa 22 NST (thiếu NST 21), 1 chứa 24 NST (thừa NST 21)." },
+{ type: "abcd", q: "Một nhiễm sắc thể có trình tự gene ABCDEFGH bị mất đoạn DE. Trình tự còn lại là", o: ["ABCFGH.", "ABDEFGH.", "ABCDEH.", "ABCDEFGH."], a: 0, explain: "Mất đoạn DE thì đoạn còn lại nối lại thành ABCFGH." },
 { type: "abcd", q: "Mendel tiến hành thí nghiệm nổi tiếng trên đối tượng", o: ["ruồi giấm.", "đậu Hà Lan.", "chuột nhắt.", "vi khuẩn."], a: 1, explain: "Mendel đã sử dụng đậu Hà Lan để tiến hành các thí nghiệm lai." },
 { type: "abcd", q: "Theo quy luật phân li, mỗi giao tử chỉ chứa", o: ["cả hai allele của một gene.", "một allele trong một cặp allele.", "hai allele trội.", "các allele luôn giống nhau."], a: 1, explain: "Trong giảm phân, các thành viên của một cặp allele phân li đồng đều về các giao tử nên mỗi giao tử chỉ chứa 1 allele." },
 { type: "abcd", q: "Điều kiện cơ bản để các cặp tính trạng di truyền độc lập là các cặp gene", o: ["nằm trên cùng một nhiễm sắc thể và liên kết hoàn toàn.", "nằm trên các cặp nhiễm sắc thể tương đồng khác nhau.", "đều nằm trong tế bào chất.", "luôn cùng quy định một tính trạng."], a: 1, explain: "Quy luật phân li độc lập nghiệm đúng khi các cặp allele nằm trên các cặp NST tương đồng khác nhau." },
@@ -33,21 +32,22 @@ window.ON_TAP_DATA = [
 { type: "abcd", q: "Hoán vị gene xảy ra do", o: ["trao đổi chéo giữa các chromatid khác nguồn trong cặp NST tương đồng kép.", "trao đổi đoạn giữa hai NST không tương đồng.", "nhân đôi NST ở kì sau.", "sự phân li của các ribosome."], a: 0, explain: "Hoán vị gene do trao đổi chéo ở kì đầu giảm phân I giữa các chromatid khác nguồn." },
 { type: "abcd", q: "Tần số hoán vị gene có giá trị", o: ["luôn lớn hơn 50%.", "luôn bằng 100%.", "không vượt quá 50%.", "luôn bằng 0%."], a: 2, explain: "Tần số hoán vị gene luôn dao động trong khoảng 0% < f ≤ 50%." },
 { type: "abcd", q: "Ở người và đa số động vật có vú, giới tính cái thường có cặp NST giới tính", o: ["XY.", "XX.", "XO.", "ZZ."], a: 1, explain: "Ở người và thú, con cái có cặp NST giới tính XX, con đực là XY." },
-  { type: "abcd", q: "Gene nằm trên vùng không tương đồng của NST X có đặc điểm", o: ["bố truyền allele trên X cho tất cả con trai.", "bố truyền NST X cho con gái.", "mẹ chỉ truyền allele đó cho con trai.", "không di truyền qua thế hệ."], a: 1, explain: "Bố (XY) sẽ truyền NST X cho con gái và truyền NST Y cho con trai." },
-  { type: "abcd", q: "Ở ruồi giấm, gene quy định màu mắt nằm trên X; allele W trội hoàn toàn so với w. Ruồi đực X^wY có kiểu hình", o: ["mắt đỏ.", "mắt trắng.", "mắt đỏ và trắng.", "không xác định."], a: 1, explain: "Ruồi đực chỉ có 1 NST X mang allele lặn w nên biểu hiện kiểu hình mắt trắng." },
-  { type: "abcd", q: "Cơ thể có kiểu gene AB/ab, hai gene liên kết hoàn toàn, khi giảm phân tạo các loại giao tử", o: ["AB và ab.", "Ab và aB.", "AB, Ab, aB, ab với tỉ lệ bằng nhau.", "chỉ AB."], a: 0, explain: "Liên kết hoàn toàn tạo 2 loại giao tử liên kết với tỉ lệ bằng nhau là AB và ab." },
+{ type: "abcd", q: "Gene nằm trên vùng không tương đồng của NST X có đặc điểm", o: ["bố truyền allele trên X cho tất cả con trai.", "bố truyền NST X cho con gái.", "mẹ chỉ truyền allele đó cho con trai.", "không di truyền qua thế hệ."], a: 1, explain: "Bố (XY) sẽ truyền NST X cho con gái và truyền NST Y cho con trai." },
+{ type: "abcd", q: "Ở ruồi giấm, gene quy định màu mắt nằm trên X; allele W trội hoàn toàn so với w. Ruồi đực X^wY có kiểu hình", o: ["mắt đỏ.", "mắt trắng.", "mắt đỏ và trắng.", "không xác định."], a: 1, explain: "Ruồi đực chỉ có 1 NST X mang allele lặn w nên biểu hiện kiểu hình mắt trắng." },
+{ type: "abcd", q: "Cơ thể có kiểu gene AB/ab, hai gene liên kết hoàn toàn, khi giảm phân tạo các loại giao tử", o: ["AB và ab.", "Ab và aB.", "AB, Ab, aB, ab với tỉ lệ bằng nhau.", "chỉ AB."], a: 0, explain: "Liên kết hoàn toàn tạo 2 loại giao tử liên kết với tỉ lệ bằng nhau là AB và ab." },
   { type: "abcd", q: "Ở cơ thể AB/ab có tần số hoán vị gene 20%, tỉ lệ giao tử hoán vị Ab là", o: ["10%.", "20%.", "40%.", "80%."], a: 0, explain: "Tần số hoán vị f = 20%. Tỉ lệ giao tử hoán vị = f/2 = 20%/2 = 10%." },
-  { type: "abcd", q: "Cho ruồi cái X^WX^w lai với ruồi đực X^WY. Tỉ lệ con cái mắt đỏ trong tổng số đời con là", o: ["0%.", "25%.", "50%.", "75%."], a: 2, explain: "Đời con có 4 tổ hợp: X^WX^W, X^WX^w (2 con cái mắt đỏ), X^WY (đực đỏ), X^wY (đực trắng). Tỉ lệ con cái mắt đỏ là 2/4 = 50%." },
-  { type: "abcd", q: "Hai gene liên kết có khoảng cách di truyền càng lớn thì nhìn chung tần số hoán vị gene", o: ["càng nhỏ.", "càng lớn, nhưng không vượt quá 50%.", "luôn bằng 0%.", "không liên quan đến khoảng cách."], a: 1, explain: "Tần số hoán vị tỉ lệ thuận với khoảng cách giữa 2 gene, nhưng tối đa không vượt quá 50%." },
-  { type: "abcd", q: "Sơ đồ ghi lại sự di truyền của một tính trạng qua nhiều thế hệ trong một gia đình gọi là", o: ["bản đồ gene.", "phả hệ.", "karyotype.", "hệ gene."], a: 1, explain: "Đây là khái niệm sơ đồ phả hệ." },
-  { type: "abcd", q: "Phương pháp nghiên cứu phả hệ được sử dụng để", o: ["theo dõi sự di truyền tính trạng qua các thế hệ.", "xác định trình tự toàn bộ DNA của loài.", "tạo giống cây trồng đa bội.", "đo tốc độ trao đổi chất."], a: 0, explain: "Mục đích của nghiên cứu phả hệ là theo dõi sự di truyền tính trạng qua các thế hệ." },
-  { type: "abcd", q: "Y học tư vấn dựa trên cơ sở chủ yếu nào?", o: ["chẩn đoán, lập phả hệ và các xét nghiệm/kĩ thuật di truyền.", "thử thuốc trên động vật.", "đo chiều cao và cân nặng.", "khảo sát chế độ ăn đơn thuần."], a: 0, explain: "Y học tư vấn dựa vào chẩn đoán, phả hệ và các xét nghiệm di truyền để đánh giá nguy cơ." },
-  { type: "abcd", q: "Bệnh do allele lặn trên NST thường thường biểu hiện ở người có kiểu gene", o: ["AA.", "Aa.", "aa.", "AB."], a: 2, explain: "Bệnh do gene lặn chỉ biểu hiện ra kiểu hình khi ở trạng thái đồng hợp lặn (aa)." },
-  { type: "abcd", q: "Bệnh máu khó đông do allele lặn trên X thường gặp ở nam nhiều hơn vì", o: ["nam giới có hai NST X.", "nam giới chỉ có một NST X nên allele lặn có thể biểu hiện.", "nữ giới không có NST X.", "gene chỉ hoạt động ở nữ."], a: 1, explain: "Nam giới (XY) chỉ có 1 NST X, do đó chỉ cần 1 allele lặn là đã biểu hiện bệnh. Nữ giới (XX) phải có cả 2 allele lặn mới biểu hiện bệnh." },
-  { type: "abcd", q: "Hai vợ chồng đều dị hợp Aa về bệnh lặn trên NST thường. Xác suất mỗi lần sinh con mắc bệnh là", o: ["0%.", "25%.", "50%.", "75%."], a: 1, explain: "Aa x Aa -> 1/4 AA : 2/4 Aa : 1/4 aa. Xác suất con mắc bệnh (aa) là 25%." },
-  { type: "abcd", q: "Người bố mắc bệnh lặn liên kết X (X^aY), mẹ bình thường không mang allele bệnh (X^AX^A). Con gái sinh ra", o: ["đều mắc bệnh.", "đều không mắc bệnh nhưng mang allele bệnh.", "đều không mang allele bệnh.", "một nửa mắc bệnh."], a: 1, explain: "Bố (X^aY) truyền X^a cho con gái. Mẹ (X^AX^A) truyền X^A cho con gái. Con gái có kiểu gene X^AX^a (không mắc bệnh nhưng mang gene bệnh)." },
-  { type: "abcd", q: "Một chức năng của y học tư vấn là", o: ["điều trị dứt điểm tất cả bệnh di truyền.", "cung cấp thông tin nguy cơ di truyền và lời khuyên sinh sản.", "thay thế hoàn toàn mọi xét nghiệm.", "đảm bảo con sinh ra không mắc bệnh."], a: 1, explain: "Y học tư vấn cung cấp thông tin về nguy cơ mắc bệnh di truyền để đưa ra lời khuyên về hôn nhân và sinh sản." }
-];
+{ type: "abcd", q: "Cho ruồi cái X^WX^w lai với ruồi đực X^WY. Tỉ lệ con cái mắt đỏ trong tổng số đời con là", o: ["0%.", "25%.", "50%.", "75%."], a: 2, explain: "Đời con có 4 tổ hợp: X^WX^W, X^WX^w (2 con cái mắt đỏ), X^WY (đực đỏ), X^wY (đực trắng). Tỉ lệ con cái mắt đỏ là 2/4 = 50%." },
+{ type: "abcd", q: "Hai gene liên kết có khoảng cách di truyền càng lớn thì nhìn chung tần số hoán vị gene", o: ["càng nhỏ.", "càng lớn, nhưng không vượt quá 50%.", "luôn bằng 0%.", "không liên quan đến khoảng cách."], a: 1, explain: "Tần số hoán vị tỉ lệ thuận với khoảng cách giữa 2 gene, nhưng tối đa không vượt quá 50%." },
+{ type: "abcd", q: "Sơ đồ ghi lại sự di truyền của một tính trạng qua nhiều thế hệ trong một gia đình gọi là", o: ["bản đồ gene.", "phả hệ.", "karyotype.", "hệ gene."], a: 1, explain: "Đây là khái niệm sơ đồ phả hệ." },
+{ type: "abcd", q: "Phương pháp nghiên cứu phả hệ được sử dụng để", o: ["theo dõi sự di truyền tính trạng qua các thế hệ.", "xác định trình tự toàn bộ DNA của loài.", "tạo giống cây trồng đa bội.", "đo tốc độ trao đổi chất."], a: 0, explain: "Mục đích của nghiên cứu phả hệ là theo dõi sự di truyền tính trạng qua các thế hệ." },
+{ type: "abcd", q: "Y học tư vấn dựa trên cơ sở chủ yếu nào?", o: ["chẩn đoán, lập phả hệ và các xét nghiệm/kĩ thuật di truyền.", "thử thuốc trên động vật.", "đo chiều cao và cân nặng.", "khảo sát chế độ ăn đơn thuần."], a: 0, explain: "Y học tư vấn dựa vào chẩn đoán, phả hệ và các xét nghiệm di truyền để đánh giá nguy cơ." },
+{ type: "abcd", q: "Bệnh do allele lặn trên NST thường thường biểu hiện ở người có kiểu gene", o: ["AA.", "Aa.", "aa.", "AB."], a: 2, explain: "Bệnh do gene lặn chỉ biểu hiện ra kiểu hình khi ở trạng thái đồng hợp lặn (aa)." },
+{ type: "abcd", q: "Bệnh máu khó đông do allele lặn trên X thường gặp ở nam nhiều hơn vì", o: ["nam giới có hai NST X.", "nam giới chỉ có một NST X nên allele lặn có thể biểu hiện.", "nữ giới không có NST X.", "gene chỉ hoạt động ở nữ."], a: 1, explain: "Nam giới (XY) chỉ có 1 NST X, do đó chỉ cần 1 allele lặn là đã biểu hiện bệnh. Nữ giới (XX) phải có cả 2 allele lặn mới biểu hiện bệnh." },
+{ type: "abcd", q: "Hai vợ chồng đều dị hợp Aa về bệnh lặn trên NST thường. Xác suất mỗi lần sinh con mắc bệnh là", o: ["0%.", "25%.", "50%.", "75%."], a: 1, explain: "Aa x Aa -> 1/4 AA : 2/4 Aa : 1/4 aa. Xác suất con mắc bệnh (aa) là 25%." },
+{ type: "abcd", q: "Người bố mắc bệnh lặn liên kết X (X^aY), mẹ bình thường không mang allele bệnh (X^AX^A). Con gái sinh ra", o: ["đều mắc bệnh.", "đều không mắc bệnh nhưng mang allele bệnh.", "đều không mang allele bệnh.", "một nửa mắc bệnh."], a: 1, explain: "Bố (X^aY) truyền X^a cho con gái. Mẹ (X^AX^A) truyền X^A cho con gái. Con gái có kiểu gene X^AX^a (không mắc bệnh nhưng mang gene bệnh)." },
+{ type: "abcd", q: "Một chức năng của y học tư vấn là", o: ["điều trị dứt điểm tất cả bệnh di truyền.", "cung cấp thông tin nguy cơ di truyền và lời khuyên sinh sản.", "thay thế hoàn toàn mọi xét nghiệm.", "đảm bảo con sinh ra không mắc bệnh."], a: 1, explain: "Y học tư vấn cung cấp thông tin về nguy cơ mắc bệnh di truyền để đưa ra lời khuyên về hôn nhân và sinh sản." },
+
+// --- PHẦN II: TRẮC NGHIỆM ĐÚNG/SAI (Bắt đầu) ---
 { type: "dungsai", q: "Đột biến gene và công nghệ gene", statements: [
   { text: "Đột biến điểm là đột biến liên quan đến một cặp nucleotide.", answer: true },
   { text: "Đột biến thay thế một cặp nucleotide luôn làm thay đổi một amino acid trong protein.", answer: false },
@@ -75,41 +75,27 @@ window.ON_TAP_DATA = [
   { text: "Phép lai I^A I^O x I^B I^O có thể sinh con nhóm máu O với xác suất 25%.", answer: true },
   { text: "Phép lai giữa hai người nhóm máu AB có thể sinh con nhóm máu O.", answer: false }
 ], explain: "I^A I^O là nhóm máu A. AB x AB không thể tạo ra nhóm máu O." },
-
-{ type: "dungsai", q: "Liên kết gene và hoán vị gene", statements: [
-  { text: "Các gene nằm trên cùng một NST có xu hướng di truyền cùng nhau.", answer: true },
-  { text: "Hoán vị gene thường phát sinh do trao đổi chéo giữa hai chromatid khác nguồn trong cặp NST tương đồng kép.", answer: true },
-  { text: "Tần số hoán vị gene có thể đạt 75%.", answer: false },
-  { text: "Nếu hai gene liên kết hoàn toàn, cơ thể AB/ab chỉ tạo hai loại giao tử AB và ab.", answer: true }
-], explain: "Tần số hoán vị gene luôn dao động từ 0% đến 50%, không thể đạt 75%." },
-
-{ type: "dungsai", q: "Di truyền giới tính và liên kết với giới tính", statements: [
-  { text: "Ở người, nữ giới thường có cặp NST giới tính XX.", answer: true },
-  { text: "Gene nằm trên vùng không tương đồng của X được bố truyền trực tiếp cho tất cả con trai.", answer: false },
-  { text: "Nam giới mang allele lặn gây bệnh trên X thường biểu hiện bệnh nếu không có allele tương ứng trên Y.", answer: true },
-  { text: "Người mẹ X^A X^a và bố X^A Y sinh con trai mắc bệnh với xác suất 50% tính trên tổng số con.", answer: false }
-], explain: "Bố truyền Y cho con trai. X^A X^a x X^A Y tạo ra 1/4 X^a Y (con trai bệnh) nên xác suất trên tổng số con là 25%." },
-
-{ type: "dungsai", q: "Di truyền học người", statements: [
-  { text: "Phả hệ là sơ đồ biểu diễn sự di truyền của một tính trạng qua các thế hệ trong gia đình.", answer: true },
-  { text: "Phương pháp nghiên cứu tế bào học có thể hỗ trợ phát hiện bất thường về số lượng hoặc cấu trúc NST.", answer: true },
-  { text: "Bệnh lặn trên NST thường chỉ biểu hiện ở người dị hợp tử.", answer: false },
-  { text: "Nếu cả bố và mẹ đều Aa về một bệnh do gene lặn trên NST thường, xác suất con mắc bệnh là 1/4.", answer: true }
-], explain: "Bệnh lặn NST thường biểu hiện ở đồng hợp lặn (aa). Aa x Aa -> 1/4 aa." },
-
-{ type: "dungsai", q: "Di truyền y học và tư vấn", statements: [
-  { text: "Y học tư vấn có thể dựa vào chẩn đoán, lập phả hệ và xét nghiệm di truyền.", answer: true },
-  { text: "Mục tiêu của tư vấn di truyền là cung cấp thông tin về nguy cơ bệnh di truyền ở đời con.", answer: true },
-  { text: "Y học tư vấn có thể bảo đảm loại bỏ hoàn toàn mọi bệnh di truyền ở thế hệ sau.", answer: false },
-  { text: "Nếu bố mắc bệnh lặn liên kết X và mẹ không mang allele bệnh, mọi con gái đều nhận allele bệnh từ bố nhưng không mắc bệnh.", answer: true }
-], explain: "Không thể loại bỏ hoàn toàn. Con gái nhận X^a từ bố và X^A từ mẹ nên có kiểu gene X^A X^a (không bệnh)." },
-  { type: "dungsai", q: "Di truyền học người (tiếp theo)", statements: [
+    { type: "dungsai", q: "Liên kết gene và hoán vị gene", statements: [
+    { text: "Các gene nằm trên cùng một NST có xu hướng di truyền cùng nhau.", answer: true },
+    { text: "Hoán vị gene thường phát sinh do trao đổi chéo giữa hai chromatid khác nguồn trong cặp NST tương đồng kép.", answer: true },
+    { text: "Tần số hoán vị gene có thể đạt 75%.", answer: false },
+    { text: "Nếu hai gene liên kết hoàn toàn, cơ thể AB/ab chỉ tạo hai loại giao tử AB và ab.", answer: true }
+  ], explain: "Tần số hoán vị gene luôn dao động từ 0% đến 50%, không thể đạt 75%." },
+  
+  { type: "dungsai", q: "Di truyền giới tính và liên kết với giới tính", statements: [
+    { text: "Ở người, nữ giới thường có cặp NST giới tính XX.", answer: true },
+    { text: "Gene nằm trên vùng không tương đồng của X được bố truyền trực tiếp cho tất cả con trai.", answer: false },
+    { text: "Nam giới mang allele lặn gây bệnh trên X thường biểu hiện bệnh nếu không có allele tương ứng trên Y.", answer: true },
+    { text: "Người mẹ X^A X^a và bố X^A Y sinh con trai mắc bệnh với xác suất 50% tính trên tổng số con.", answer: false }
+  ], explain: "Bố truyền Y cho con trai. X^A X^a x X^A Y tạo ra 1/4 X^a Y (con trai bệnh) nên xác suất trên tổng số con là 25%." },
+  
+  { type: "dungsai", q: "Di truyền học người", statements: [
+    { text: "Phả hệ là sơ đồ biểu diễn sự di truyền của một tính trạng qua các thế hệ trong gia đình.", answer: true },
+    { text: "Phương pháp nghiên cứu tế bào học có thể hỗ trợ phát hiện bất thường về số lượng hoặc cấu trúc NST.", answer: true },
     { text: "Bệnh lặn trên NST thường chỉ biểu hiện ở người dị hợp tử.", answer: false },
-    { text: "Nếu cả bố và mẹ đều Aa về một bệnh do gene lặn trên NST thường, xác suất con mắc bệnh là 1/4.", answer: true },
-    { text: "Y học tư vấn có thể dựa vào chẩn đoán, lập phả hệ và xét nghiệm di truyền.", answer: true },
-    { text: "Mục tiêu của tư vấn di truyền là cung cấp thông tin về nguy cơ bệnh di truyền ở đời con.", answer: true }
+    { text: "Nếu cả bố và mẹ đều Aa về một bệnh do gene lặn trên NST thường, xác suất con mắc bệnh là 1/4.", answer: true }
   ], explain: "Bệnh lặn NST thường biểu hiện ở đồng hợp lặn (aa). Aa x Aa -> 1/4 aa." },
-
+  
   { type: "dungsai", q: "Di truyền y học và tư vấn", statements: [
     { text: "Y học tư vấn có thể dựa vào chẩn đoán, lập phả hệ và xét nghiệm di truyền.", answer: true },
     { text: "Mục tiêu của tư vấn di truyền là cung cấp thông tin về nguy cơ bệnh di truyền ở đời con.", answer: true },
@@ -117,7 +103,7 @@ window.ON_TAP_DATA = [
     { text: "Nếu bố mắc bệnh lặn liên kết X và mẹ không mang allele bệnh, mọi con gái đều nhận allele bệnh từ bố nhưng không mắc bệnh.", answer: true }
   ], explain: "Không thể loại bỏ hoàn toàn. Con gái nhận X^a từ bố và X^A từ mẹ nên có kiểu gene X^A X^a (không bệnh)." },
 
-  // --- PHẦN III: TRẢ LỜI NGẮN (1-10) ---
+  // --- PHẦN III: TRẢ LỜI NGẮN (10 CÂU) ---
   { type: "tlngan", q: "Một NST có trình tự gene ABCDEFGH bị mất đoạn DEF. Đoạn bị mất chứa bao nhiêu gene?", accept: ["3", "ba"], hint: "Đếm số chữ cái trong đoạn bị mất.", explain: "Đoạn bị mất là D, E, F gồm 3 gene." },
   { type: "tlngan", q: "Một cơ thể có kiểu gene AaBbDd, các cặp gene phân li độc lập. Theo lí thuyết, cơ thể tạo tối đa bao nhiêu loại giao tử?", accept: ["8", "tám"], hint: "Áp dụng công thức 2^n với n là số cặp dị hợp.", explain: "2^3 = 8 loại giao tử." },
   { type: "tlngan", q: "Cơ thể AaBb tự thụ phấn, hai cặp gene phân li độc lập. Đời con có tối đa bao nhiêu loại kiểu gene?", accept: ["9", "chín"], hint: "Mỗi cặp Aa x Aa tạo 3 kiểu gene.", explain: "3 x 3 = 9 kiểu gene." },
